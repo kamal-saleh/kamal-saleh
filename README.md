@@ -1,70 +1,40 @@
-## 👋 Hi, I'm Kamal Saleh
-### Unity Game Developer | AR & VR | Simulation & Educational Games
+# Kamal Saleh — Unity Gameplay Programmer
 
-🎮 Unity Game Developer with 5+ years of experience building entertainment, simulation, and educational games
-and immersive AR/VR applications using Unity and Unreal Engine 5.
-I specialize in scalable gameplay systems, clean architecture, and impactful user experiences.
+I build gameplay systems in Unity: first-person interaction, inventory and world state, AI, and the app-side features around a game. Working in games since 2017, currently team lead on a first-person horror game.
 
----
-
-## 🛠️ Tech Stack
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) 
-![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![AR](https://img.shields.io/badge/AR-%23FF6F00.svg?style=for-the-badge)
-![VR](https://img.shields.io/badge/VR-%23E53935.svg?style=for-the-badge)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+Giza, Egypt · open to remote
+[itch.io](https://kamalsaleh.itch.io/) · [LinkedIn](https://www.linkedin.com/in/kamal-alhagan/)
 
 ---
 
-## 🚀 What I Build
-- 🎮 Simulation & serious games focused on real-world problem solving
-- 🧠 Educational and training games with measurable learning outcomes
-- 🥽 AR & VR applications for therapy, training, and immersive learning
-- ⚙️ Modular gameplay systems, AI logic, and performance-optimized mechanics
-- 📱 Cross-platform mobile and desktop games
+## Shipped and in-development work
+
+### [Clocked Out](https://www.aethrastudios.com/games/clocked-out/) — Aethra Studios
+First-person horror game about the last seven hours of a motel night shift.
+**My role:** Team Lead on gameplay — interaction system, inventory and key management, door and room state, night-shift progression (23:00–06:00), event-driven horror scripting.
+
+### [Rocketman](https://store.steampowered.com/app/2518480/Rocketman/) — Senet Interactive
+Top-down action RPG with tower-defense elements. Playable demo on Steam, full release in development.
+**My role:** the region- and zone-based Defensive Unit AI — threat/support evaluation, protection priorities, target-state transitions and return-to-zone logic.
+→ [How the AI works](https://github.com/kamal-saleh/rocketman-gameplay-ai)
+
+### [The Last Stamp](https://kamalsaleh.itch.io/the-last-stamp) and [The Quiet Shift: 3:17 AM](https://kamalsaleh.itch.io/the-quiet-shift-317-am)
+Two short horror games I designed and built solo in Unity, playable in the browser.
+
+### B7 fitness app — Clouds Software Solutions
+Live on [Google Play](https://play.google.com/store/apps/details?id=com.clouds.b7) and the [App Store](https://apps.apple.com/kw/app/b7/id1575316899).
+**My role:** six API-driven feature areas — video streaming, workout scheduling, coach-to-player workflows, account deletion, VIP subscriptions and social sharing.
+
+### The Savings Game and The Micro Business Game — Phantasm Solutions
+Educational simulations on [Google Play](https://play.google.com/store/apps/details?id=de.sparkasse.savingsgame) and the [App Store](https://apps.apple.com/us/app/the-savings-game/id1583366017).
 
 ---
 
-## 💼 Work Experience
+## What I work with
 
-### 🎯 Unity Game Developer — **Senet Interactive**
-**Rocket Man | Jun 2025 – Aug 2025**
-- Designed and implemented defensive AI systems using priority-based zone logic
-- Built dynamic support and distance override systems for responsive unit behavior
-- Optimized large-region gameplay flow and multi-zone interactions
+**Engines:** Unity, C# (primary) · Unreal Engine 5, C++ (about a year) · Python
+**Gameplay:** first-person interaction, inventory and item handling, door and world-state systems, event-driven scripting, zone-based AI, dialogue, tutorials, economy systems
+**Platform:** API integration, video streaming, subscriptions, social sharing, Android/iOS, AR/VR
+**Tools:** UI Toolkit, New Input System, NavMeshAgent, Addressables, Git, Jira, Trello
 
-### 🎯 Unity Game Developer (Part-Time) — **Clouds Software Solutions**
-**Jul 2023 – May 2025**
-- Developed core systems for B7 sports application
-- Integrated API-based video streaming for exercise content
-- Implemented workout scheduling and coach-to-player training workflows
-
-### 🎯 Unity Game Developer — **Phantasm Solutions (Freelance)**
-**Jun 2021 – Feb 2023**
-- Developed simulation games for family budgeting and micro-business sustainability
-- Built reusable systems for UI, skills, products, employment, and localization
-
----
-
-## 🎓 Education
-- 🎓 BSc in Computer Science — Akhbar Elyom Academy (2016)
-  - Graduation Project: 3D Super Mario (Excellent)
-- 🎮 Game Design & Development — Michigan State University (2018)
-
----
-
-## 🌍 Languages
-- Arabic
-- English
-
----
-
-## 🕘 Previous Experience
-- Unity Game Developer — Gameit.ai (2022)
-- Unity Game Developer — Inspire.eg (2018)
-- Unity Game Developer — Hexel Labs (2017)
+kamal-saleh@outlook.com
