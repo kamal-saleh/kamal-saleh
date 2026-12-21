@@ -1,40 +1,17 @@
-# Kamal Saleh — Unity Gameplay Programmer
+# Kamal Saleh
 
-I build gameplay systems in Unity: first-person interaction, inventory and world state, AI, and the app-side features around a game. Working in games since 2017, currently team lead on a first-person horror game.
+Unity gameplay programmer and team lead, in games since 2017. I build gameplay systems: first-person interaction, inventory and world state, AI, and the app-side features around a game.
 
-Cairo, Egypt · remote or on-site
-[Portfolio](https://kamal-saleh.github.io) · [itch.io](https://kamalsaleh.itch.io/) · [LinkedIn](https://www.linkedin.com/in/kamal-alhagan/)
+Cairo, Egypt · remote or on-site · [Portfolio](https://kamal-saleh.github.io) · [itch.io](https://kamalsaleh.itch.io/) · [LinkedIn](https://www.linkedin.com/in/kamal-alhagan/)
 
----
+**Work I've shipped or am building**
 
-## Shipped and in-development work
+- [Rocketman](https://github.com/kamal-saleh/rocketman-gameplay-ai) — the Defensive Unit AI for a top-down action RPG at Senet Interactive. Playable demo on Steam, full release in development.
+- [Clocked Out](https://github.com/kamal-saleh/clocked-out-gameplay) — gameplay systems for a first-person horror game at Aethra Studios, where I'm the team lead. In development.
+- [The Last Stamp](https://kamalsaleh.itch.io/the-last-stamp) and [The Quiet Shift: 3:17 AM](https://kamalsaleh.itch.io/the-quiet-shift-317-am) — two short horror games I designed and built solo, playable in the browser.
+- [B7 fitness app](https://github.com/kamal-saleh/b7-app) — six API-driven feature areas at Clouds Software Solutions, live on Google Play and the App Store.
+- [The Savings Game and The Micro Business Game](https://github.com/kamal-saleh/educational-simulations) — published educational simulations, delivered through Phantasm Solutions.
 
-### [Clocked Out](https://www.aethrastudios.com/games/clocked-out/) — Aethra Studios
-First-person horror game about the last seven hours of a motel night shift.
-**My role:** Team Lead on gameplay — interaction system, inventory and key management, door and room state, night-shift progression (23:00–06:00), event-driven horror scripting.
-
-### [Rocketman](https://store.steampowered.com/app/2518480/Rocketman/) — Senet Interactive
-Top-down action RPG with tower-defense elements. Playable demo on Steam, full release in development.
-**My role:** the region- and zone-based Defensive Unit AI — threat/support evaluation, protection priorities, target-state transitions and return-to-zone logic.
-→ [How the AI works](https://github.com/kamal-saleh/rocketman-gameplay-ai)
-
-### [The Last Stamp](https://kamalsaleh.itch.io/the-last-stamp) and [The Quiet Shift: 3:17 AM](https://kamalsaleh.itch.io/the-quiet-shift-317-am)
-Two short horror games I designed and built solo in Unity, playable in the browser.
-
-### [B7 fitness app](https://github.com/kamal-saleh/b7-app) — Clouds Software Solutions
-Live on [Google Play](https://play.google.com/store/apps/details?id=com.clouds.b7) and the [App Store](https://apps.apple.com/kw/app/b7/id1575316899).
-**My role:** six API-driven feature areas — video streaming, workout scheduling, coach-to-player workflows, account deletion, VIP subscriptions and social sharing.
-
-### [The Savings Game and The Micro Business Game](https://github.com/kamal-saleh/educational-simulations) — Phantasm Solutions
-Educational simulations on [Google Play](https://play.google.com/store/apps/details?id=de.sparkasse.savingsgame) and the [App Store](https://apps.apple.com/us/app/the-savings-game/id1583366017).
-
----
-
-## What I work with
-
-**Engines:** Unity, C# (primary) · Unreal Engine 5, C++ (about a year) · Python
-**Gameplay:** first-person interaction, inventory and item handling, door and world-state systems, event-driven scripting, zone-based AI, dialogue, tutorials, economy systems
-**Platform:** API integration, video streaming, subscriptions, social sharing, Android/iOS, AR/VR
-**Tools:** UI Toolkit, New Input System, NavMeshAgent, Addressables, Git, Jira, Trello
+**Tools I use most:** Unity and C#, UI Toolkit, New Input System, NavMeshAgent, Addressables, Git. About a year of Unreal Engine 5 and C++.
 
 kamal-saleh@outlook.com
