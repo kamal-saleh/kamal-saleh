@@ -34,7 +34,7 @@ In games since 2017, with shipped work on Google Play and the App Store.
 - [The Savings Game and The Micro Business Game](https://github.com/kamal-saleh/educational-simulations), published educational simulations, delivered through Phantasm Solutions.
 
 <p align="center">
-  <img alt="Kamal's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kamal-saleh&show_icons=true&hide_border=true&bg_color=08090D&title_color=FF6A45&icon_color=5FE0C0&text_color=C9D1D9" />
+  <img alt="Kamal's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kamal-saleh&show_icons=true&hide_border=true&bg_color=08090D&title_color=FF6A45&icon_color=5FE0C0&text_color=C9D1D9&hide=stars,issues&rank_icon=github" />
 </p>
 
 <p align="center">
