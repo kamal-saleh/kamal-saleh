@@ -2,8 +2,8 @@
 
 I build gameplay systems in Unity: first-person interaction, inventory and world state, AI, and the app-side features around a game. Working in games since 2017, currently team lead on a first-person horror game.
 
-Giza, Egypt · open to remote
-[itch.io](https://kamalsaleh.itch.io/) · [LinkedIn](https://www.linkedin.com/in/kamal-alhagan/)
+Cairo, Egypt · remote or on-site
+[Portfolio](https://kamal-saleh.github.io) · [itch.io](https://kamalsaleh.itch.io/) · [LinkedIn](https://www.linkedin.com/in/kamal-alhagan/)
 
 ---
 
@@ -21,11 +21,11 @@ Top-down action RPG with tower-defense elements. Playable demo on Steam, full re
 ### [The Last Stamp](https://kamalsaleh.itch.io/the-last-stamp) and [The Quiet Shift: 3:17 AM](https://kamalsaleh.itch.io/the-quiet-shift-317-am)
 Two short horror games I designed and built solo in Unity, playable in the browser.
 
-### B7 fitness app — Clouds Software Solutions
+### [B7 fitness app](https://github.com/kamal-saleh/b7-app) — Clouds Software Solutions
 Live on [Google Play](https://play.google.com/store/apps/details?id=com.clouds.b7) and the [App Store](https://apps.apple.com/kw/app/b7/id1575316899).
 **My role:** six API-driven feature areas — video streaming, workout scheduling, coach-to-player workflows, account deletion, VIP subscriptions and social sharing.
 
-### The Savings Game and The Micro Business Game — Phantasm Solutions
+### [The Savings Game and The Micro Business Game](https://github.com/kamal-saleh/educational-simulations) — Phantasm Solutions
 Educational simulations on [Google Play](https://play.google.com/store/apps/details?id=de.sparkasse.savingsgame) and the [App Store](https://apps.apple.com/us/app/the-savings-game/id1583366017).
 
 ---
