@@ -37,12 +37,6 @@ Looking for a first data analysis role, after five years building systems in Uni
 
 A console application that takes a sales file through loading, validation, inspection, cleaning, transformation, analysis and reporting. Six single-responsibility modules, 24 pytest tests, and a tagged [v1.0.0 release](https://github.com/kamal-saleh/Business-Data-Analyzer/releases/tag/v1.0.0) with the generated reports committed. Next: SQL as a data source, then a Streamlit front end.
 
-## Analytics and systems
-
-**[SignalFlow](https://github.com/kamal-saleh/SignalFlow)** &nbsp;·&nbsp; C#, .NET, LLM
-
-Prototype that ranks live football events for broadcast. Candidate signals are scored on importance, urgency and supporting evidence, checked against recent coverage, then turned into audience-specific commentary by a local model (Ollama). Multi-agent pipeline, ASP.NET dashboard, unit tests. Same job as analytics: turn a stream of raw events into ranked, explainable output.
-
 ## Game development (5+ years, Unity / C#)
 
 Games are where most of my shipped work is, and the discipline carries over: systems design, data-driven content, performance, and getting things released.
