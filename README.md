@@ -1,11 +1,11 @@
 <h1 align="center">Kamal Saleh</h1>
 
-<p align="center"><b>Moving into data analysis</b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; pandas &nbsp;·&nbsp; SQL (learning)</p>
+<p align="center"><b>Moving into data analysis</b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; pandas</p>
 
 <p align="center">
 Five years building and shipping software in Unity and C#, now moving towards data.<br/>
 So far that means one Python and pandas project, taken end to end on my own: a raw sales file in, the cleaned data analysed, reports out, and tests around it.<br/>
-SQL is the next thing I am learning, and I am looking for a first data analysis role.
+Looking for a first data analysis role.
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ SQL is the next thing I am learning, and I am looking for a first data analysis 
 
 **[Business-Data-Analyzer](https://github.com/kamal-saleh/Business-Data-Analyzer)** &nbsp;·&nbsp; Python, pandas, pytest &nbsp;·&nbsp; [v1.0.0 release](https://github.com/kamal-saleh/Business-Data-Analyzer/releases/tag/v1.0.0)
 
-A console application I built end to end: it takes a raw sales file through loading, validation, inspection, cleaning, transformation, analysis and reporting, in six single-responsibility modules, with 24 pytest tests and a tagged release. The dataset is a handful of sample rows, so it is a worked exercise rather than a real analysis.
+A console application I built end to end: it takes a raw sales file through loading, validation, inspection, cleaning, transformation, analysis and reporting, in six single-responsibility modules, with 24 pytest tests and a tagged release. The dataset is a handful of sample rows, so it is a worked exercise rather than a real analysis, and it is a console application, not a dashboard.
 
 What it does, and what I learned building it:
 
@@ -36,8 +36,6 @@ What it does, and what I learned building it:
 - **Analysing with pandas:** revenue by product, region and month, quantity sold, average order value, totals.
 - **Reporting:** a text summary and four CSV exports, with the whole pipeline running from one entry point.
 - **Testing:** 24 pytest tests across the modules, failure paths included.
-
-**Next: SQL.** I am learning it now. The project's roadmap is to swap the CSV for a SQL database, then put a small Streamlit page on top. No dashboards, no BI tools and no visualisation work yet.
 
 ## Game development (5+ years, Unity / C#)
 
