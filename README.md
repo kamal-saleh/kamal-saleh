@@ -1,11 +1,11 @@
 <h1 align="center">Kamal Saleh</h1>
 
-<p align="center"><b>Data Analyst</b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; pandas &nbsp;·&nbsp; Data cleaning, analysis &amp; reporting</p>
+<p align="center"><b>Moving into data analysis</b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; pandas &nbsp;·&nbsp; SQL (learning)</p>
 
 <p align="center">
-I turn raw data into clean tables, clear summaries and reports someone can act on.<br/>
-Python and pandas, tested code, and a plain explanation of what the numbers say.<br/>
-Looking for a first data analysis role, after five years building systems in Unity and C#.
+Five years building and shipping software in Unity and C#, now moving towards data.<br/>
+So far that means one Python and pandas project, taken end to end on my own: a raw sales file in, the cleaned data analysed, reports out, and tests around it.<br/>
+SQL is the next thing I am learning, and I am looking for a first data analysis role.
 </p>
 
 <p align="center">
@@ -22,20 +22,22 @@ Looking for a first data analysis role, after five years building systems in Uni
   <img alt="Unity" src="https://img.shields.io/badge/Unity-0B0D12?style=flat-square&logo=unity&logoColor=5FE0C0" />
 </p>
 
-## What I do with data
+## Data work so far
 
-- **Load and check:** read a raw CSV, confirm the required columns exist and that the numeric fields really are numeric, and fail loudly instead of guessing.
-- **Clean:** drop duplicates, handle missing values, parse date columns and discard rows whose dates won't convert.
-- **Transform:** derive the fields the analysis needs, such as line totals and year/month keys.
-- **Analyse:** group and aggregate with pandas: revenue by product, region and month, quantity sold, average order value, totals.
-- **Report:** write a summary report and export each result set to CSV, with the whole pipeline running from one entry point.
-- **Test:** a pytest suite per module, failure paths included.
+**[Business-Data-Analyzer](https://github.com/kamal-saleh/Business-Data-Analyzer)** &nbsp;·&nbsp; Python, pandas, pytest &nbsp;·&nbsp; [v1.0.0 release](https://github.com/kamal-saleh/Business-Data-Analyzer/releases/tag/v1.0.0)
 
-## Data projects
+A console application I built end to end: it takes a raw sales file through loading, validation, inspection, cleaning, transformation, analysis and reporting, in six single-responsibility modules, with 24 pytest tests and a tagged release. The dataset is a handful of sample rows, so it is a worked exercise rather than a real analysis.
 
-**[Business-Data-Analyzer](https://github.com/kamal-saleh/Business-Data-Analyzer)** &nbsp;·&nbsp; Python, pandas, pytest
+What it does, and what I learned building it:
 
-A console application that takes a sales file through loading, validation, inspection, cleaning, transformation, analysis and reporting. Six single-responsibility modules, 24 pytest tests, and a tagged [v1.0.0 release](https://github.com/kamal-saleh/Business-Data-Analyzer/releases/tag/v1.0.0) with the generated reports committed. Next: SQL as a data source, then a Streamlit front end.
+- **Loading and validating:** read a raw CSV, check the required columns are there and that quantity and price are really numeric, and fail loudly instead of guessing.
+- **Cleaning:** drop duplicates, handle missing values, parse the date column and remove rows whose dates will not convert.
+- **Transforming:** derive line totals and year/month keys so the data can be grouped.
+- **Analysing with pandas:** revenue by product, region and month, quantity sold, average order value, totals.
+- **Reporting:** a text summary and four CSV exports, with the whole pipeline running from one entry point.
+- **Testing:** 24 pytest tests across the modules, failure paths included.
+
+**Next: SQL.** I am learning it now. The project's roadmap is to swap the CSV for a SQL database, then put a small Streamlit page on top. No dashboards, no BI tools and no visualisation work yet.
 
 ## Game development (5+ years, Unity / C#)
 
