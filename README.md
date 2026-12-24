@@ -20,6 +20,10 @@ Looking for a first data analysis role.
   <img alt="Git" src="https://img.shields.io/badge/Git-0B0D12?style=flat-square&logo=git&logoColor=5FE0C0" />
   <img alt="C%23" src="https://img.shields.io/badge/C%23-0B0D12?style=flat-square&logo=csharp&logoColor=5FE0C0" />
   <img alt="Unity" src="https://img.shields.io/badge/Unity-0B0D12?style=flat-square&logo=unity&logoColor=5FE0C0" />
+  <img alt="Unreal Engine 5" src="https://img.shields.io/badge/Unreal%20Engine%205-0B0D12?style=flat-square&logo=unrealengine&logoColor=5FE0C0" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0B0D12?style=flat-square&logo=cplusplus&logoColor=5FE0C0" />
+  <img alt="Android" src="https://img.shields.io/badge/Android-0B0D12?style=flat-square&logo=android&logoColor=5FE0C0" />
+  <img alt="iOS" src="https://img.shields.io/badge/iOS-0B0D12?style=flat-square&logo=ios&logoColor=5FE0C0" />
 </p>
 
 ## Data work so far
