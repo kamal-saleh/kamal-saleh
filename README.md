@@ -42,3 +42,5 @@ In games since 2017, with shipped work on Google Play and the App Store.
 </p>
 
 <p align="center"><sub>Open to full-time, part-time, freelance and contract work, remote or on-site. Cairo, Egypt.</sub></p>
+
+<p align="center"><sub>Outside games: <a href="https://github.com/kamal-saleh/Business-Data-Analyzer">Business-Data-Analyzer</a>, a Python data-analysis project.</sub></p>
